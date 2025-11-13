@@ -7,3 +7,22 @@ abstract class Forme {
     print("calcul de l'aire... ");
   }
 }
+
+class cercle extends Forme {
+  final double rayon;
+  cercle(this.rayon);
+  @override
+  double calculerAire() => 3.1444 * rayon * rayon;
+}
+
+class rectangle extends Forme {
+  final double longueur, largeur;
+  rectangle(this.longueur, this.largeur);
+
+  @override
+  double calculerAire() => longueur * largeur;
+}
+
+void main() {
+  
+}
