@@ -24,5 +24,12 @@ class rectangle extends Forme {
 }
 
 void main() {
-  
+  var cer = cercle(4);
+  var rect = rectangle(4, 2);
+
+  cer.afficherMessage();
+
+  print('Aire du cercle:${cer.calculerAire()}');
+  rect.afficherMessage();
+  print("Aire du rectangle : ${rect.calculerAire()}");
 }
