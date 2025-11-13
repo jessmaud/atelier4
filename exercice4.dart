@@ -30,3 +30,16 @@ class Film extends Media {
     print("ceci est un film :$titre de $dureeMinutes min");
   }
 }
+
+// creation du main
+
+void main() {
+  List<Media> catalogue = [
+    livre('ma vie A toronto', "jesmina Dos-reis"),
+    Film("bad influencers", 180)
+  ];
+
+  for (var e in catalogue) {
+    e.afficherType();
+  }
+}
