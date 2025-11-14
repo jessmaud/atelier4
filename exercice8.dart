@@ -13,11 +13,22 @@ class Livre {
     print("titre :$titre, auteur: $auteur");
   }
 
-   static void afficherTotalLivres() {
+  static void afficherTotalLivres() {
     print("Total de livres créés: $totalLivres");
   }
 
   int get pages => _pages;
+}
+
+class Roman extends Livre {
+  String genre;
+    Roman(String titre, String auteur, this.genre) : super(titre, auteur);
+
+    @override
+  void afficherInfos() {
+    super.afficherInfos();
+    print("Genre: $genre");
+  }
 }
 
 void main() {
@@ -30,4 +41,14 @@ void main() {
   l2.afficherInfos();
   l3.afficherInfos();
   l4.afficherInfos();
+
+  Roman r1 = Roman("Police", "Hugo Boris", "Policier");
+  Roman r2 = Roman("Dune", "Frank Herbert", "Science-fiction");
+
+  r1.afficherInfos();
+  r2.afficherInfos();
+
+  // 7. Affichage du total de livres créés
+  Livre.afficherTotalLivres();
+
 }
