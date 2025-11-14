@@ -1,11 +1,23 @@
 class Livre {
   String titre;
   String auteur;
-  Livre(this.auteur, this.titre);
+  final int _pages = 200;
+
+  static int totalLivres = 0;
+
+  Livre(this.auteur, this.titre) {
+    totalLivres++;
+  }
 
   void afficherInfos() {
     print("titre :$titre, auteur: $auteur");
   }
+
+   static void afficherTotalLivres() {
+    print("Total de livres créés: $totalLivres");
+  }
+
+  int get pages => _pages;
 }
 
 void main() {
